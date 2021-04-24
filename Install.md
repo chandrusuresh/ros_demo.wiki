@@ -1,4 +1,3 @@
-# ros_demo
 ROS/Gazebo demo using the ROTORS framework
 Rotors Github page can be accessed [here](https://github.com/ethz-asl/rotors_simulator). 
 
