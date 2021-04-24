@@ -1,4 +1,4 @@
-This document uses the ros_demo/launch/mav_hovering_demo.launch as an example. 
+This document uses the `ros_demo/launch/mav_hovering_demo.launch` as an example. 
 
 ## Launch file
 The wiki for `roslaunch` can be found [here](http://wiki.ros.org/roslaunch). Some tips on using launch files for large projects are given [here](http://wiki.ros.org/roslaunch/Tutorials/Roslaunch%20tips%20for%20larger%20projects).
